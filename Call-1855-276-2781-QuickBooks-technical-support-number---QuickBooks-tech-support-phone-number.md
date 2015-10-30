@@ -1,5 +1,4 @@
-Call 1 800 860 9230 QuickBooks technical support number   QuickBooks tech support phone number
-Call 1 855 276 2781 QuickBooks technical support phone number / QuickBooks tech support phone number
+Call 1 855 276 2781 QuickBooks technical support number / QuickBooks tech support phone number
 Call 1 855 276 2781 QuickBooks technical support number / QuickBooks tech support number
 Call 1 855 276 2781 QuickBooks technical support phone number / QuickBooks tech support phone number
 Call 1 855 276 2781 QuickBooks technical support number / QuickBooks tech support number
